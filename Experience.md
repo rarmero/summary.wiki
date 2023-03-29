@@ -66,7 +66,7 @@ One person fully in charge, giving specific work instructions and another person
 
 ## Software developer - LinialSoft - (7/7/03 al 7/6/04)
 
-## Software developer with Visual C++ MFC
+### Software developer with Visual C++ MFC
 
 - Furniture and interiorims sector
 - Support customers and learning to explain how works a software design. 
