@@ -1,3 +1,0 @@
-Eduaction
-Experience
-Freelance
