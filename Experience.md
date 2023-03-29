@@ -1,6 +1,6 @@
 ## Software Developer - Spin - (10/2018 - 04/2022)
 
-# Developing software on industrial sector, mainly carbon and pharma
+### Developing software on industrial sector, mainly carbon and pharma
 
 - Legacy and new software.
 
@@ -14,7 +14,7 @@
 
 ## Consultor - Altran (03/2017- 10/2018)
 
-## Support, operation and maintenance on banking sector.
+### Support, operation and maintenance on banking sector.
 
 - SEPA, Bolsa, CRM, operativa bancaria diaria.
 - Use data mart software.
@@ -24,7 +24,7 @@
 
 ## Sotware Developer - Semi telecontrol (02/2016-02/2017)
 
-# Software developer SCADA.
+### Software developer SCADA.
 
 - Development of evolutionary, maintenance, architecture changes, reengineering, migrations,... of various remote control applications within the electrical sector, especially scada.
 - Real time software. Graphic libraries: gdi/gdi+
@@ -33,7 +33,7 @@
 
 ## Operations - ESMA-DATA (05/2015-12/2015)
 
-# Management, support, integration and development on electronic comerce platform.
+### Management, support, integration and development on electronic comerce platform.
 
 - Development of internal tools to manage support costumers tasks.
 - Platform compound of : 
@@ -62,11 +62,11 @@ One person fully in charge, giving specific work instructions and another person
 - Tecnologies : C#, SQL Server, .Net . web, desk and console app with webservices.
 - Metodologies : Desing patterns, OOP, SOLID, Unit Test, SourceSafe.
 
-## [Freelance (2004-2014)](freelance.qmd)
+## [Freelance (2004-2014)](https://github.com/rarmero/summary/wiki/freelance)
 
 ## Software developer - LinialSoft - (7/7/03 al 7/6/04)
 
-# Software developer with Visual C++ MFC
+## Software developer with Visual C++ MFC
 
 - Furniture and interiorims sector
 - Support customers and learning to explain how works a software design. 
@@ -82,7 +82,7 @@ Locate in Andorra.
 
 ## Web Developer - Bvirtual - (11/00 - 3/01)
 
-# Projects:
+### Projects:
 
 - Target1(site que gestione totalmente solo)
 - Fontvella, Lanjarón, 
