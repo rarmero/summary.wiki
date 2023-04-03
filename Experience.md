@@ -8,7 +8,9 @@
 
 - Collaboration with team of engineers.
 - Customer interaction skills.
-- Deal with requerimients and needs of the costumer and project management.
+- Deal with requirements and needs of the costumer and project management.
+- Integration software with System Platform and MES (Wonderware) and Transaction Manager ( Rockwell)
+- Expert transforming legacy software.
 
 - .Net Framework and SQL server. others languages: c++, Android, Java.
 
