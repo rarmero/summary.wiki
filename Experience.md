@@ -105,18 +105,15 @@ Formation on : Bolero / Tamino. Java servlets.
 
 ## SPICERS	10/2/03 - 28/2/03
 
-De estuve en SPICERS, mayorista de productos relacionados con la oficina, desarrollé actividades de sistemas, programación de scripts (WSH) y asistencia a usuarios.
+wholesaler of office related products, I developed system activities, script programming (WSH) and user assistance.
 
 ## SBS	3/99 - 11/99
 
-I made a migration of the Comercial Union applications from the Host platform to Unix.
-adaptation of the year 2000 of the applications of the Rovira Virgili University
-adequacy of the euro of an application of the Government of Cantabria.
-Formation on : Bolero / Tamino. Java servlets.
+I was in a service company (SBS Software Business Solutions) developing activities as a systems technician and network administrator, on the NT platform with IBM Netfinity servers. Within these activities, he gave training courses to the employees of the companies where we implemented our solutions.
 
 ## AHTEC	2/02/98 - 15 /12/98
-Estuve en el servicio post-venta y ofreciendo asistencia técnica telefónica o in situ.
+sevices: post-venta, helpdesk, support by phone or in situ.
 
 ## BULL-UPC	15/5/97 - 2/98
-Estuve como operador de comunicaciones en la red de la UPC y ofreciendo asistencia a los usuarios
+communications and network operator in the UPC and offering assistance to users
 
