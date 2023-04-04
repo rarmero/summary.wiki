@@ -11,8 +11,15 @@
 ## CIFO La Violeta - Barcelona (Sept/22 - July/2023)
 
 - App web. Java, SpringBoot, React. -(550h)
+
+https://rarmero.github.io/appwebcifolavioleta/
+
 - Devops.(100h)
+
+https://github.com/rarmero/devopsdelivery
+
 - Scrum. (200h)
+
 
 ## Microsoft Learning (Juny-Sept 2022)
 
