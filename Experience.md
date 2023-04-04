@@ -1,4 +1,4 @@
-## Software Developer - Spin - (10/2018 - 04/2022)
+## Software Developer - Spin - (10/2018 - 06/2022)
 
 ### Developing software on industrial sector, mainly carbon and pharma
 
@@ -18,7 +18,7 @@
 
 ### Support, operation and maintenance on banking sector.
 
-- SEPA, Bolsa, CRM, operativa bancaria diaria.
+- SEPA, Bolsa, CRM, daily bank operations.
 - Use data mart software.
 - Integrations with BdE: CIRBE, SEPBLAC,...
 - Enviroment host, web y SAP.
