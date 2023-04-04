@@ -21,10 +21,10 @@
 - SEPA, Bolsa, CRM, daily bank operations.
 - Use data mart software.
 - Integrations with BdE: CIRBE, SEPBLAC,...
-- Enviroment host, web y SAP.
-- Tecnologies:  .Net, C#, asp, ASP.net, Oracle, Sql Server, T-SQL
+- Environment host, web y SAP.
+- Technologies:  .Net, C#, asp, ASP.net, Oracle, Sql Server, T-SQL
 
-## Sotware Developer - Semi telecontrol (02/2016-02/2017)
+## Software Developer - Semi telecontrol (02/2016-02/2017)
 
 ### Software developer SCADA.
 
@@ -35,7 +35,7 @@
 
 ## Operations - ESMA-DATA (05/2015-12/2015)
 
-### Management, support, integration and development on electronic comerce platform.
+### Management, support, integration and development on electronic commerce platform.
 
 - Development of internal tools to manage support costumers tasks.
 - Platform compound of : 
@@ -47,22 +47,15 @@
 - Installation and configuration.
 - Consultant about integration:
 
-```{mermaid}
-flowchart LR
-A[ERP client source] --> B[Biztalk]
-B --> C[ERP client destine ]
-
-```
-
 Files exchange formats: EDIFACT,IDOC, XML,PLANO,...
 
-- comunicative skills with customers.
+- communicative skills with customers.
 
 - People management:
 One person fully in charge, giving specific work instructions and another person giving guidance and support when necessary.
 
-- Tecnologies : C#, SQL Server, .Net . web, desk and console app with webservices.
-- Metodologies : Desing patterns, OOP, SOLID, Unit Test, SourceSafe.
+- Technologies : C#, SQL Server, .Net . web, desk and console app with webservices.
+- Methodologies : Design patterns, OOP, SOLID, Unit Test, SourceSafe.
 
 ## [Freelance (2004-2014)](https://github.com/rarmero/summary/wiki/freelance)
 
@@ -112,7 +105,7 @@ wholesaler of office related products, I developed system activities, script pro
 I was in a service company (SBS Software Business Solutions) developing activities as a systems technician and network administrator, on the NT platform with IBM Netfinity servers. Within these activities, he gave training courses to the employees of the companies where we implemented our solutions.
 
 ## AHTEC	2/02/98 - 15 /12/98
-sevices: post-venta, helpdesk, support by phone or in situ.
+services: post-venta, helpdesk, support by phone or in situ.
 
 ## BULL-UPC	15/5/97 - 2/98
 communications and network operator in the UPC and offering assistance to users
