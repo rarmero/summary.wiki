@@ -95,8 +95,11 @@ Tecnologie: asp / sql server.
 
 ## Software AG como programador junior.	1/00 - 9/00
 
-Realicé una migración de los aplicativos de Comercial Union de plataforma Host a Unix; he colaborado en la adecuación del año 2000 de los aplicativos de la universidad Rovira Virgili y colaboré, por último, en la adecuación del euro de un aplicativo del Gobierno de Cantabria.
-Además estuve programando con Bolero/Tamino, realizando servlets en dicho lenguaje e incluso algo con java.
+- Migration of the Comercial Union applications from the Host platform to Unix.
+- Adaptation of the year 2000 of the applications of the Rovira Virgili University
+- Adequacy of the euro of an application of the Government of Cantabria.
+
+Formation on : Bolero / Tamino. Java servlets.
 
 # (Support, helpdesk and system)
 
@@ -106,7 +109,10 @@ De estuve en SPICERS, mayorista de productos relacionados con la oficina, desarr
 
 ## SBS	3/99 - 11/99
 
-Estuve en una empresa de servicios (SBS Software Bussines Solutions) desarrollando actividades como técnico de sistemas y administrador de redes, en la plataforma NT con servidores Netfinity de IBM. Dentro de estas actividades impartía cursos de formación a los empleados de las empresas donde implantábamos nuestras soluciones.
+I made a migration of the Comercial Union applications from the Host platform to Unix.
+adaptation of the year 2000 of the applications of the Rovira Virgili University
+adequacy of the euro of an application of the Government of Cantabria.
+Formation on : Bolero / Tamino. Java servlets.
 
 ## AHTEC	2/02/98 - 15 /12/98
 Estuve en el servicio post-venta y ofreciendo asistencia técnica telefónica o in situ.
